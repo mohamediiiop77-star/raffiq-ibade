@@ -1,0 +1,19 @@
+{
+  "name": "رفيق العبادة",
+  "short_name": "رفيق العبادة",
+  "description": "تطبيق الصلاة والقرآن والأذكار ومواعيد رمضان",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#14332d",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
